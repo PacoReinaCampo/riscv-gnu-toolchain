@@ -1,3 +1,3 @@
 # riscv-gnu-toolchain
 
-GNU toolchain for RISC-V
+GNU ToolChain for RISC-V

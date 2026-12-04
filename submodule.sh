@@ -43,13 +43,20 @@
 ###################################################################################
 
 # Remove Submodule
-git rm -rf general
-git rm -rf vector
-git rm -rf matrix
-git rm -rf tensor
+git rm -rf general/riscv-opcodes
+git rm -rf general/sail-riscv
+git rm -rf general/riscv-tests
+git rm -rf general/riscv-isa-sim
+git rm -rf general/riscv-gcc
+git rm -rf general/riscv-gdb
 
 # Update Submodule
 git submodule update --init --recursive --remote
 
 # Add Submodule
-git submodule add --force https://github.com/riscv-collab/riscv-gnu-toolchain general
+git submodule add --force https://github.com/PacoReinaCampo/riscv-opcodes.git general/riscv-opcodes
+git submodule add --force https://github.com/PacoReinaCampo/sail-riscv.git general/sail-riscv
+git submodule add --force https://github.com/PacoReinaCampo/riscv-tests.git general/riscv-tests
+git submodule add --force https://github.com/PacoReinaCampo/riscv-isa-sim.git general/riscv-isa-sim
+git submodule add --force https://github.com/PacoReinaCampo/riscv-gdb.git general/riscv-gdb
+git submodule add --force https://github.com/PacoReinaCampo/riscv-gcc.git general/riscv-gcc
